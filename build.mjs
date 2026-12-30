@@ -193,6 +193,8 @@ ${index}
 
 ${checkedLine()}
 
+[Search by employer or location](${SITE}/us-new-grad-jobs?${UTM}&utm_content=search)
+
 </div>
 
 ${banner}
